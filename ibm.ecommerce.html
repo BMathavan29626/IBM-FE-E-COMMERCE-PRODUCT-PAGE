@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IBM Products Catalog - Enterprise Computing Solutions</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#0f62fe',secondary:'#0530ad'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body { font-family: 'IBM Plex Sans', sans-serif; }
+.card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(15, 98, 254, 0.1); }
+.filter-sidebar { backdrop-filter: blur(10px); }
+.comparison-panel { transform: translateY(100%); transition: transform 0.3s ease-in-out; }
+.comparison-panel.active { transform: translateY(0); }
+.modal-overlay { backdrop-filter: blur(8px); }
+</style>
+</head>
+<body class="bg-gray-50">
+
+<header class="bg-white shadow-lg border-b border-gray-200 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-18">
+<div class="flex items-center">
+<div class="text-3xl font-bold text-primary tracking-tight">IBM</div>
+</div>
+<nav class="hidden md:flex items-center space-x-10">
+<a href="https://readdy.ai/home/8cb8cafb-05dc-48aa-9663-405a833b590c/9b2f5b08-6601-4770-acde-b085425a55d8" data-readdy="true" class="text-gray-800 hover:text-primary font-medium transition-colors cursor-pointer">Home</a>
+<a href="#" class="text-primary font-medium transition-colors cursor-pointer">Products</a>
+<a href="#" class="text-gray-800 hover:text-primary font-medium transition-colors cursor-pointer">ThinkPad</a>
+<a href="#" class="text-gray-800 hover:text-primary font-medium transition-colors cursor-pointer">ThinkCentre</a>
+<a href="#" class="text-gray-800 hover:text-primary font-medium transition-colors cursor-pointer">Power Systems</a>
+<a href="#" class="text-gray-800 hover:text-primary font-medium transition-colors cursor-pointer">Cloud</a>
+<a href="#" class="text-gray-800 hover:text-primary font-medium transition-colors cursor-pointer">Services</a>
+</nav>
+<div class="flex items-center space-x-5">
+<div class="relative">
+<input type="text" id="main-search" placeholder="Search IBM products..." class="w-72 pl-12 pr-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-gray-50">
+<div class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center">
+<i class="ri-search-line text-gray-500"></i>
+</div>
+<div id="search-suggestions" class="absolute top-full left-0 right-0 bg-white border border-gray-200 rounded-lg shadow-lg mt-1 hidden z-50">
+<div class="p-2">
+<div class="px-3 py-2 hover:bg-gray-50 rounded cursor-pointer">ThinkPad X1 Carbon</div>
+<div class="px-3 py-2 hover:bg-gray-50 rounded cursor-pointer">ThinkCentre M90a</div>
+<div class="px-3 py-2 hover:bg-gray-50 rounded cursor-pointer">Power Systems S1014</div>
+</div>
+</div>
+</div>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-gray-100 rounded-lg transition-colors cursor-pointer">
+<i class="ri-user-line text-gray-700 text-xl"></i>
+</button>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-gray-100 rounded-lg transition-colors cursor-pointer relative">
+<i class="ri-shopping-cart-line text-gray-700 text-xl"></i>
+<span id="cart-count" class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full w-6 h-6 flex items-center justify-center font-semibold">0</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="mb-8">
+<nav class="flex items-center space-x-2 text-sm text-gray-500 mb-4">
+<a href="https://readdy.ai/home/8cb8cafb-05dc-48aa-9663-405a833b590c/9b2f5b08-6601-4770-acde-b085425a55d8" data-readdy="true" class="hover:text-primary cursor-pointer">Home</a>
+<i class="ri-arrow-right-s-line"></i>
+<span class="text-gray-900 font-medium">Products</span>
+</nav>
+<h1 class="text-5xl font-bold text-gray-900 mb-4">Products Catalog</h1>
+<p class="text-xl text-gray-600 max-w-3xl">Discover IBM's comprehensive range of enterprise computing solutions designed for modern businesses</p>
+</div>
+
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 mb-12">
+<div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer border border-gray-100 card-hover">
+<div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-lg">
+<img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Modern%20laptop%20computer%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=64&height=64&seq=cat1&orientation=squarish" alt="Laptops" class="w-full h-full object-cover">
+</div>
+<h3 class="text-sm font-semibold text-gray-900 text-center" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Laptops</h3>
+<p class="text-xs text-gray-500 text-center mt-1">247 products</p>
+</div>
+<div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer border border-gray-100 card-hover">
+<div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-lg">
+<img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Desktop%20computer%20workstation%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=64&height=64&seq=cat2&orientation=squarish" alt="Desktops" class="w-full h-full object-cover">
+</div>
+<h3 class="text-sm font-semibold text-gray-900 text-center" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Desktops</h3>
+<p class="text-xs text-gray-500 text-center mt-1">156 products</p>
+</div>
+<div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer border border-gray-100 card-hover">
+<div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-lg">
+<img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Server%20rack%20system%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=64&height=64&seq=cat3&orientation=squarish" alt="Servers" class="w-full h-full object-cover">
+</div>
+<h3 class="text-sm font-semibold text-gray-900 text-center" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Servers</h3>
+<p class="text-xs text-gray-500 text-center mt-1">89 products</p>
+</div>
+<div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer border border-gray-100 card-hover">
+<div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-lg">
+<img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Professional%20workstation%20computer%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=64&height=64&seq=cat4&orientation=squarish" alt="Workstations" class="w-full h-full object-cover">
+</div>
+<h3 class="text-sm font-semibold text-gray-900 text-center" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Workstations</h3>
+<p class="text-xs text-gray-500 text-center mt-1">73 products</p>
+</div>
+<div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer border border-gray-100 card-hover">
+<div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-lg">
+<img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Computer%20accessories%20and%20peripherals%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=64&height=64&seq=cat5&orientation=squarish" alt="Accessories" class="w-full h-full object-cover">
+</div>
+<h3 class="text-sm font-semibold text-gray-900 text-center" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Accessories</h3>
+<p class="text-xs text-gray-500 text-center mt-1">312 products</p>
+</div>
+<div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer border border-gray-100 card-hover">
+<div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-lg">
+<img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Cloud%20computing%20services%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=64&height=64&seq=cat6&orientation=squarish" alt="Cloud Solutions" class="w-full h-full object-cover">
+</div>
+<h3 class="text-sm font-semibold text-gray-900 text-center" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Cloud Solutions</h3>
+<p class="text-xs text-gray-500 text-center mt-1">45 products</p>
+</div>
+</div>
+
+<div class="flex gap-8">
+<aside class="w-80 bg-white rounded-xl shadow-lg p-6 h-fit sticky top-24 border border-gray-100">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-xl font-bold text-gray-900">Filters</h2>
+<button id="clear-filters" class="text-sm text-primary hover:text-secondary cursor-pointer">Clear All</button>
+</div>
+
+<div class="space-y-6">
+<div>
+<h3 class="font-semibold text-gray-900 mb-3 flex items-center justify-between cursor-pointer" data-toggle="category-filter">
+<span>Category</span>
+<i class="ri-arrow-down-s-line transform transition-transform"></i>
+</h3>
+<div id="category-filter" class="space-y-2">
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">Laptops (247)</span>
+</label>
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">Desktops (156)</span>
+</label>
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">Servers (89)</span>
+</label>
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">Workstations (73)</span>
+</label>
+</div>
+</div>
+
+<div>
+<h3 class="font-semibold text-gray-900 mb-3 flex items-center justify-between cursor-pointer" data-toggle="price-filter">
+<span>Price Range</span>
+<i class="ri-arrow-down-s-line transform transition-transform"></i>
+</h3>
+<div id="price-filter" class="space-y-4">
+<div class="relative">
+<input type="range" min="0" max="100000" value="50000" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer slider">
+<div class="flex justify-between text-sm text-gray-500 mt-2">
+<span>$0</span>
+<span>$100,000+</span>
+</div>
+</div>
+<div class="flex space-x-2">
+<input type="number" placeholder="Min" class="flex-1 px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+<input type="number" placeholder="Max" class="flex-1 px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="font-semibold text-gray-900 mb-3 flex items-center justify-between cursor-pointer" data-toggle="brand-filter">
+<span>Brand Series</span>
+<i class="ri-arrow-down-s-line transform transition-transform"></i>
+</h3>
+<div id="brand-filter" class="space-y-2">
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">ThinkPad</span>
+</label>
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">ThinkCentre</span>
+</label>
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">Power Systems</span>
+</label>
+<label class="flex items-center cursor-pointer">
+<input type="checkbox" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-primary text-sm hidden"></i>
+</div>
+<span class="text-gray-700">LinuxONE</span>
+</label>
+</div>
+</div>
+
+<div>
+<h3 class="font-semibold text-gray-900 mb-3 flex items-center justify-between cursor-pointer" data-toggle="specs-filter">
+<span>Specifications</span>
+<i class="ri-arrow-down-s-line transform transition-transform"></i>
+</h3>
+<div id="specs-filter" class="space-y-4">
+<div>
+<label class="text-sm font-medium text-gray-700 mb-2 block">Processor</label>
+<select class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+<option>All Processors</option>
+<option>Intel Core i5</option>
+<option>Intel Core i7</option>
+<option>Intel Core i9</option>
+<option>AMD Ryzen 5</option>
+<option>AMD Ryzen 7</option>
+</select>
+</div>
+<div>
+<label class="text-sm font-medium text-gray-700 mb-2 block">Memory</label>
+<select class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+<option>All Memory</option>
+<option>8GB</option>
+<option>16GB</option>
+<option>32GB</option>
+<option>64GB+</option>
+</select>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="font-semibold text-gray-900 mb-3 flex items-center justify-between cursor-pointer" data-toggle="rating-filter">
+<span>Customer Rating</span>
+<i class="ri-arrow-down-s-line transform transition-transform"></i>
+</h3>
+<div id="rating-filter" class="space-y-2">
+<label class="flex items-center cursor-pointer">
+<input type="radio" name="rating" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded-full mr-3 flex items-center justify-center">
+<div class="w-2 h-2 bg-primary rounded-full hidden"></div>
+</div>
+<div class="flex items-center">
+<div class="flex text-yellow-400 text-sm mr-2">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+<span class="text-gray-700">& Up</span>
+</div>
+</label>
+<label class="flex items-center cursor-pointer">
+<input type="radio" name="rating" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded-full mr-3 flex items-center justify-center">
+<div class="w-2 h-2 bg-primary rounded-full hidden"></div>
+</div>
+<div class="flex items-center">
+<div class="flex text-yellow-400 text-sm mr-2">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-line"></i>
+</div>
+<span class="text-gray-700">& Up</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</aside>
+
+<div class="flex-1">
+<div class="bg-white rounded-xl shadow-lg p-6 mb-8 border border-gray-100">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div class="flex items-center space-x-4">
+<div class="relative flex-1 lg:w-96">
+<input type="text" id="product-search" placeholder="Search products..." class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-sm">
+<div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+<i class="ri-search-line text-gray-500"></i>
+</div>
+</div>
+<button id="advanced-search-btn" class="px-4 py-3 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer flex items-center space-x-2">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-filter-3-line text-gray-600"></i>
+</div>
+<span class="text-sm text-gray-700">Filters</span>
+</button>
+</div>
+<div class="flex items-center space-x-4">
+<div class="flex items-center space-x-2">
+<label class="text-sm text-gray-700">Sort by:</label>
+<select id="sort-select" class="px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+<option>Best Match</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Newest First</option>
+<option>Best Rated</option>
+<option>Most Popular</option>
+</select>
+</div>
+<div class="flex items-center space-x-2">
+<button id="grid-view" class="p-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer bg-primary text-white">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-grid-line"></i>
+</div>
+</button>
+<button id="list-view" class="p-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-list-check"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+<div class="text-sm text-gray-600">
+Showing <span id="results-count">1-24</span> of <span id="total-results">877</span> results
+</div>
+</div>
+
+<div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20ThinkPad%20X1%20Carbon%20Gen%2011%20premium%20business%20laptop%2C%20ultra-thin%20professional%20notebook%2C%20carbon%20fiber%20design%2C%20enterprise%20mobile%20workstation%2C%20sleek%20modern%20laptop%2C%20high-end%20business%20computer%2C%20professional%20workspace%20setup%2C%20minimalist%20product%20photography%20with%20clean%20white%20background&width=300&height=224&seq=prod1&orientation=landscape" alt="ThinkPad X1 Carbon Gen 11" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-red-500 text-white px-2 py-1 rounded-full text-xs font-bold">Best Seller</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="1">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">ThinkPad X1 Carbon Gen 11</h3>
+<p class="text-sm text-gray-600 mb-3">Intel Core i7-1365U, 32GB LPDDR5, 1TB SSD, 14" WUXGA</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(324 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<div>
+<span class="text-2xl font-bold text-gray-900">$2,299</span>
+<span class="text-sm text-gray-500 line-through ml-2">$2,599</span>
+</div>
+<div class="text-sm text-green-600 font-medium">Save $300</div>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Add to Cart</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="1">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20ThinkCentre%20M90a%20all-in-one%20desktop%20computer%2C%20modern%20business%20workstation%2C%20sleek%20professional%20AIO%20PC%2C%20enterprise%20desktop%20solution%2C%20contemporary%20office%20computer%2C%20minimalist%20workspace%20setup%2C%20clean%20product%20photography%20with%20white%20background&width=300&height=224&seq=prod2&orientation=landscape" alt="ThinkCentre M90a AIO" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-green-500 text-white px-2 py-1 rounded-full text-xs font-bold">Eco Friendly</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="2">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">ThinkCentre M90a AIO</h3>
+<p class="text-sm text-gray-600 mb-3">Intel Core i5-12400, 16GB DDR4, 512GB SSD, 23.8" FHD</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-half-line"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(187 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-2xl font-bold text-gray-900">$1,399</span>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Add to Cart</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="2">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20Power%20Systems%20S1014%20enterprise%20server%2C%20high-performance%20business%20server%20system%2C%20professional%20data%20center%20equipment%2C%20mission-critical%20computing%20platform%2C%20advanced%20server%20infrastructure%2C%20enterprise%20IT%20hardware%2C%20clean%20product%20photography%20with%20white%20background&width=300&height=224&seq=prod3&orientation=landscape" alt="Power Systems S1014" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-purple-500 text-white px-2 py-1 rounded-full text-xs font-bold">Enterprise</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="3">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">Power Systems S1014</h3>
+<p class="text-sm text-gray-600 mb-3">POWER9 Processor, 128GB Memory, 1.92TB SSD, AIX/Linux</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-half-line"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(67 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-2xl font-bold text-gray-900">$24,999</span>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Request Quote</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20ThinkPad%20P1%20Gen%206%20mobile%20workstation%20laptop%2C%20professional%20engineering%20notebook%2C%20high-performance%20business%20laptop%2C%20workstation-class%20mobile%20computer%2C%20premium%20professional%20device%2C%20sleek%20workstation%20design%2C%20clean%20product%20photography%20with%20white%20background&width=300&height=224&seq=prod4&orientation=landscape" alt="ThinkPad P1 Gen 6" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-blue-500 text-white px-2 py-1 rounded-full text-xs font-bold">Workstation</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="4">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">ThinkPad P1 Gen 6</h3>
+<p class="text-sm text-gray-600 mb-3">Intel Core i9-13900H, 64GB DDR5, 2TB SSD, RTX 4080</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(156 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<div>
+<span class="text-2xl font-bold text-gray-900">$4,299</span>
+<span class="text-sm text-gray-500 line-through ml-2">$4,799</span>
+</div>
+<div class="text-sm text-green-600 font-medium">Save $500</div>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Add to Cart</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="4">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20ThinkCentre%20M75q%20Tiny%20mini%20desktop%20computer%2C%20compact%20business%20PC%2C%20small%20form%20factor%20workstation%2C%20space-saving%20office%20computer%2C%20minimalist%20desktop%20solution%2C%20professional%20mini%20PC%2C%20clean%20product%20photography%20with%20white%20background&width=300&height=224&seq=prod5&orientation=landscape" alt="ThinkCentre M75q Tiny" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-orange-500 text-white px-2 py-1 rounded-full text-xs font-bold">Compact</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="5">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">ThinkCentre M75q Tiny</h3>
+<p class="text-sm text-gray-600 mb-3">AMD Ryzen 5 PRO, 16GB DDR4, 256GB SSD, Ultra Compact</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-line"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(98 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-2xl font-bold text-gray-900">$899</span>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Add to Cart</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="5">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20ThinkPad%20T14%20Gen%204%20business%20laptop%2C%20professional%20enterprise%20notebook%2C%20corporate%20mobile%20workstation%2C%20reliable%20business%20computer%2C%20modern%20professional%20laptop%2C%20enterprise%20computing%20device%2C%20clean%20product%20photography%20with%20white%20background&width=300&height=224&seq=prod6&orientation=landscape" alt="ThinkPad T14 Gen 4" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-indigo-500 text-white px-2 py-1 rounded-full text-xs font-bold">Popular</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="6">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">ThinkPad T14 Gen 4</h3>
+<p class="text-sm text-gray-600 mb-3">Intel Core i5-1335U, 16GB DDR4, 512GB SSD, 14" FHD</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-half-line"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(243 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-2xl font-bold text-gray-900">$1,599</span>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Add to Cart</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="6">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20LinuxONE%20Emperor%204%20mainframe%20server%2C%20enterprise%20mainframe%20computer%20system%2C%20high-availability%20server%20infrastructure%2C%20mission-critical%20computing%20platform%2C%20advanced%20enterprise%20server%20technology%2C%20professional%20data%20center%20equipment%2C%20clean%20product%20photography%20with%20white%20background&width=300&height=224&seq=prod7&orientation=landscape" alt="LinuxONE Emperor 4" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-red-600 text-white px-2 py-1 rounded-full text-xs font-bold">Flagship</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="7">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">LinuxONE Emperor 4</h3>
+<p class="text-sm text-gray-600 mb-3">z16 Processor, 40TB Memory, Enterprise Scale, Linux</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-half-line"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(34 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-2xl font-bold text-gray-900">$89,999</span>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Request Quote</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="7">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border border-gray-100">
+<div class="relative h-56 overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=IBM%20ThinkPad%20E14%20Gen%205%20business%20laptop%2C%20affordable%20professional%20notebook%2C%20entry-level%20business%20computer%2C%20cost-effective%20enterprise%20laptop%2C%20reliable%20work%20laptop%2C%20budget-friendly%20business%20device%2C%20clean%20product%20photography%20with%20white%20background&width=300&height=224&seq=prod8&orientation=landscape" alt="ThinkPad E14 Gen 5" class="w-full h-full object-cover object-top">
+<div class="absolute top-3 left-3 bg-teal-500 text-white px-2 py-1 rounded-full text-xs font-bold">Value</div>
+<div class="absolute top-3 right-3 flex space-x-2">
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer compare-btn" data-product-id="8">
+<i class="ri-add-line text-gray-700 text-sm"></i>
+</button>
+<button class="w-8 h-8 bg-white bg-opacity-90 rounded-full flex items-center justify-center hover:bg-opacity-100 transition-all cursor-pointer">
+<i class="ri-heart-line text-gray-700 text-sm"></i>
+</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">ThinkPad E14 Gen 5</h3>
+<p class="text-sm text-gray-600 mb-3">Intel Core i5-1335U, 8GB DDR4, 256GB SSD, 14" FHD</p>
+<div class="flex items-center mb-3">
+<div class="flex text-yellow-400 text-sm">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-line"></i>
+</div>
+<span class="text-sm text-gray-500 ml-2">(176 reviews)</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-2xl font-bold text-gray-900">$899</span>
+</div>
+<div class="flex space-x-2">
+<button class="flex-1 bg-primary text-white px-4 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer add-to-cart-btn">Add to Cart</button>
+<button class="px-4 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer quick-view-btn" data-product-id="8">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-eye-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="flex items-center justify-center mt-12 space-x-2">
+<button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-arrow-left-s-line text-gray-600"></i>
+</div>
+</button>
+<button class="px-4 py-2 bg-primary text-white rounded-lg font-medium">1</button>
+<button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer">2</button>
+<button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer">3</button>
+<span class="px-2 text-gray-500">...</span>
+<button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer">37</button>
+<button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-arrow-right-s-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</main>
+
+<div id="comparison-panel" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 shadow-2xl z-40 comparison-panel">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<h3 class="text-lg font-semibold text-gray-900">Compare Products</h3>
+<div id="comparison-items" class="flex space-x-4">
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<button id="compare-now-btn" class="bg-primary text-white px-6 py-2 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+Compare Now
+</button>
+<button id="close-comparison" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-close-line text-xl"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+
+<div id="quick-view-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden modal-overlay">
+<div class="flex items-center justify-center min-h-screen p-4">
+<div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+<div class="p-8">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-gray-900">Product Details</h2>
+<button id="close-quick-view" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-close-line text-2xl"></i>
+</div>
+</button>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div>
+<img id="modal-product-image" src="" alt="" class="w-full rounded-xl">
+</div>
+<div>
+<h3 id="modal-product-name" class="text-2xl font-bold text-gray-900 mb-4"></h3>
+<div id="modal-product-rating" class="flex items-center mb-4">
+<div class="flex text-yellow-400 text-lg">
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+<i class="ri-star-fill"></i>
+</div>
+<span class="text-gray-500 ml-2">(324 reviews)</span>
+</div>
+<div id="modal-product-price" class="text-3xl font-bold text-gray-900 mb-6">$2,299</div>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between">
+<span class="text-gray-600">Processor:</span>
+<span class="font-medium">Intel Core i7-1365U</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Memory:</span>
+<span class="font-medium">32GB LPDDR5</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Storage:</span>
+<span class="font-medium">1TB SSD</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Display:</span>
+<span class="font-medium">14" WUXGA</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Graphics:</span>
+<span class="font-medium">Intel Iris Xe</span>
+</div>
+<div class="flex justify-between">
+<span class="text-gray-600">Weight:</span>
+<span class="font-medium">2.48 lbs</span>
+</div>
+</div>
+<div class="flex space-x-4">
+<button class="flex-1 bg-primary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer">Add to Cart</button>
+<button class="px-6 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-heart-line text-gray-600"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="advanced-search-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden modal-overlay">
+<div class="flex items-center justify-center min-h-screen p-4">
+<div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+<div class="p-8">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-gray-900">Advanced Search</h2>
+<button id="close-advanced-search" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-close-line text-2xl"></i>
+</div>
+</button>
+</div>
+<div class="space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Min Price</label>
+<input type="number" placeholder="$0" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Max Price</label>
+<input type="number" placeholder="$100,000" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Processor Type</label>
+<select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+<option>All Processors</option>
+<option>Intel Core i3</option>
+<option>Intel Core i5</option>
+<option>Intel Core i7</option>
+<option>Intel Core i9</option>
+<option>AMD Ryzen 5</option>
+<option>AMD Ryzen 7</option>
+<option>AMD Ryzen 9</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Memory (RAM)</label>
+<select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+<option>All Memory</option>
+<option>4GB</option>
+<option>8GB</option>
+<option>16GB</option>
+<option>32GB</option>
+<option>64GB</option>
+<option>128GB+</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Storage Type</label>
+<select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+<option>All Storage</option>
+<option>SSD</option>
+<option>HDD</option>
+<option>Hybrid</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Operating System</label>
+<select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary bg-white">
+<option>All OS</option>
+<option>Windows 11 Pro</option>
+<option>Windows 11 Home</option>
+<option>Linux</option>
+<option>FreeDOS</option>
+</select>
+</div>
+<div class="flex space-x-4 pt-4">
+<button class="flex-1 bg-primary text-white px-6 py-3 !rounded-button font-semibold hover:bg-secondary transition-colors cursor-pointer">Apply Filters</button>
+<button class="px-6 py-3 border border-gray-300 rounded-button hover:bg-gray-50 transition-colors cursor-pointer">Reset</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<footer class="bg-gray-900 text-white py-16 mt-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+<div>
+<div class="text-2xl font-bold text-primary mb-6">IBM</div>
+<p class="text-gray-300 mb-6">Leading enterprise technology solutions for businesses worldwide. Innovation, reliability, and performance in every product.</p>
+<div class="flex space-x-4">
+<button class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors cursor-pointer">
+<i class="ri-facebook-fill text-lg"></i>
+</button>
+<button class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors cursor-pointer">
+<i class="ri-twitter-fill text-lg"></i>
+</button>
+<button class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors cursor-pointer">
+<i class="ri-linkedin-fill text-lg"></i>
+</button>
+<button class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-gray-700 transition-colors cursor-pointer">
+<i class="ri-youtube-fill text-lg"></i>
+</button>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-6">Products</h4>
+<ul class="space-y-3">
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Business Laptops</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Enterprise Desktops</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Server Solutions</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Workstations</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Accessories</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-6">Support</h4>
+<ul class="space-y-3">
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Technical Support</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Warranty Services</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Driver Downloads</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">User Manuals</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors cursor-pointer">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-6">Newsletter</h4>
+<p class="text-gray-300 mb-4">Stay updated with the latest IBM technology news and product releases.</p>
+<div class="flex">
+<input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 bg-gray-800 border border-gray-700 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-white">
+<button class="bg-primary px-6 py-3 rounded-r-lg hover:bg-blue-700 transition-colors cursor-pointer">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-send-plane-line"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<p class="text-gray-400 text-sm">© 2024 IBM Corporation. All rights reserved.</p>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a href="#" class="text-gray-400 hover:text-white text-sm transition-colors cursor-pointer">Privacy Policy</a>
+<a href="#" class="text-gray-400 hover:text-white text-sm transition-colors cursor-pointer">Terms of Service</a>
+<a href="#" class="text-gray-400 hover:text-white text-sm transition-colors cursor-pointer">Cookie Policy</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+
+<script id="search-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const mainSearch = document.getElementById('main-search');
+const productSearch = document.getElementById('product-search');
+const searchSuggestions = document.getElementById('search-suggestions');
+
+function showSuggestions() {
+searchSuggestions.classList.remove('hidden');
+}
+
+function hideSuggestions() {
+setTimeout(() => {
+searchSuggestions.classList.add('hidden');
+}, 200);
+}
+
+mainSearch.addEventListener('focus', showSuggestions);
+mainSearch.addEventListener('blur', hideSuggestions);
+
+mainSearch.addEventListener('input', function() {
+if (this.value.length > 0) {
+showSuggestions();
+} else {
+hideSuggestions();
+}
+});
+
+productSearch.addEventListener('keypress', function(e) {
+if (e.key === 'Enter') {
+const searchTerm = this.value.trim();
+if (searchTerm) {
+console.log('Searching for:', searchTerm);
+}
+}
+});
+});
+</script>
+
+<script id="filter-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const filterToggles = document.querySelectorAll('[data-toggle]');
+const checkboxes = document.querySelectorAll('label input[type="checkbox"]');
+const radioButtons = document.querySelectorAll('label input[type="radio"]');
+const clearFiltersBtn = document.getElementById('clear-filters');
+
+filterToggles.forEach(toggle => {
+toggle.addEventListener('click', function() {
+const targetId = this.getAttribute('data-toggle');
+const target = document.getElementById(targetId);
+const icon = this.querySelector('i');
+
+if (target.classList.contains('hidden')) {
+target.classList.remove('hidden');
+icon.classList.add('rotate-180');
+} else {
+target.classList.add('hidden');
+icon.classList.remove('rotate-180');
+}
+});
+});
+
+checkboxes.forEach(checkbox => {
+const parent = checkbox.parentElement;
+const checkIcon = parent.querySelector('i');
+
+parent.addEventListener('click', function(e) {
+e.preventDefault();
+checkbox.checked = !checkbox.checked;
+if (checkbox.checked) {
+checkIcon.classList.remove('hidden');
+parent.querySelector('div').classList.add('border-primary', 'bg-primary');
+parent.querySelector('div').classList.remove('border-gray-300');
+} else {
+checkIcon.classList.add('hidden');
+parent.querySelector('div').classList.remove('border-primary', 'bg-primary');
+parent.querySelector('div').classList.add('border-gray-300');
+}
+});
+});
+
+radioButtons.forEach(radio => {
+const parent = radio.parentElement;
+const dot = parent.querySelector('div div');
+
+parent.addEventListener('click', function(e) {
+e.preventDefault();
+radioButtons.forEach(r => {
+r.checked = false;
+r.parentElement.querySelector('div div').classList.add('hidden');
+r.parentElement.querySelector('div').classList.remove('border-primary');
+r.parentElement.querySelector('div').classList.add('border-gray-300');
+});
+radio.checked = true;
+dot.classList.remove('hidden');
+parent.querySelector('div').classList.add('border-primary');
+parent.querySelector('div').classList.remove('border-gray-300');
+});
+});
+
+clearFiltersBtn.addEventListener('click', function() {
+checkboxes.forEach(checkbox => {
+checkbox.checked = false;
+const parent = checkbox.parentElement;
+const checkIcon = parent.querySelector('i');
+checkIcon.classList.add('hidden');
+parent.querySelector('div').classList.remove('border-primary', 'bg-primary');
+parent.querySelector('div').classList.add('border-gray-300');
+});
+
+radioButtons.forEach(radio => {
+radio.checked = false;
+const parent = radio.parentElement;
+const dot = parent.querySelector('div div');
+dot.classList.add('hidden');
+parent.querySelector('div').classList.remove('border-primary');
+parent.querySelector('div').classList.add('border-gray-300');
+});
+});
+});
+</script>
+
+<script id="product-interactions">
+document.addEventListener('DOMContentLoaded', function() {
+const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+const cartCount = document.getElementById('cart-count');
+let currentCount = parseInt(cartCount.textContent);
+
+addToCartButtons.forEach(button => {
+button.addEventListener('click', function() {
+if (this.textContent.includes('Request Quote')) {
+this.textContent = 'Quote Requested!';
+this.classList.add('bg-green-600');
+this.classList.remove('bg-primary');
+setTimeout(() => {
+this.textContent = 'Request Quote';
+this.classList.remove('bg-green-600');
+this.classList.add('bg-primary');
+}, 3000);
+} else {
+currentCount++;
+cartCount.textContent = currentCount;
+this.textContent = 'Added!';
+this.classList.add('bg-green-600');
+this.classList.remove('bg-primary');
+setTimeout(() => {
+this.textContent = 'Add to Cart';
+this.classList.remove('bg-green-600');
+this.classList.add('bg-primary');
+}, 2000);
+}
+});
+});
+
+const sortSelect = document.getElementById('sort-select');
+sortSelect.addEventListener('change', function() {
+console.log('Sorting by:', this.value);
+});
+
+const gridViewBtn = document.getElementById('grid-view');
+const listViewBtn = document.getElementById('list-view');
+const productGrid = document.getElementById('product-grid');
+
+gridViewBtn.addEventListener('click', function() {
+this.classList.add('bg-primary', 'text-white');
+this.classList.remove('hover:bg-gray-50');
+listViewBtn.classList.remove('bg-primary', 'text-white');
+listViewBtn.classList.add('hover:bg-gray-50');
+productGrid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6';
+});
+
+listViewBtn.addEventListener('click', function() {
+this.classList.add('bg-primary', 'text-white');
+this.classList.remove('hover:bg-gray-50');
+gridViewBtn.classList.remove('bg-primary', 'text-white');
+gridViewBtn.classList.add('hover:bg-gray-50');
+productGrid.className = 'grid grid-cols-1 gap-6';
+});
+});
+</script>
+
+<script id="comparison-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const compareButtons = document.querySelectorAll('.compare-btn');
+const comparisonPanel = document.getElementById('comparison-panel');
+const comparisonItems = document.getElementById('comparison-items');
+const compareNowBtn = document.getElementById('compare-now-btn');
+const closeComparison = document.getElementById('close-comparison');
+let selectedProducts = [];
+
+compareButtons.forEach(button => {
+button.addEventListener('click', function() {
+const productId = this.getAttribute('data-product-id');
+const productCard = this.closest('.bg-white');
+const productName = productCard.querySelector('h3').textContent;
+const productImage = productCard.querySelector('img').src;
+
+if (this.querySelector('i').classList.contains('ri-add-line')) {
+if (selectedProducts.length < 4) {
+selectedProducts.push({ id: productId, name: productName, image: productImage });
+this.querySelector('i').classList.remove('ri-add-line');
+this.querySelector('i').classList.add('ri-check-line');
+this.classList.add('bg-primary', 'text-white');
+updateComparisonPanel();
+}
+} else {
+selectedProducts = selectedProducts.filter(p => p.id !== productId);
+this.querySelector('i').classList.remove('ri-check-line');
+this.querySelector('i').classList.add('ri-add-line');
+this.classList.remove('bg-primary', 'text-white');
+updateComparisonPanel();
+}
+});
+});
+
+function updateComparisonPanel() {
+if (selectedProducts.length > 0) {
+comparisonPanel.classList.add('active');
+comparisonItems.innerHTML = '';
+selectedProducts.forEach(product => {
+const item = document.createElement('div');
+item.className = 'flex items-center space-x-2 bg-gray-100 rounded-lg px-3 py-2';
+item.innerHTML = `
+<img src="${product.image}" alt="${product.name}" class="w-8 h-8 rounded object-cover">
+<span class="text-sm font-medium">${product.name}</span>
+<button class="text-gray-500 hover:text-red-500 cursor-pointer" onclick="removeFromComparison('${product.id}')">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-close-line text-sm"></i>
+</div>
+</button>
+`;
+comparisonItems.appendChild(item);
+});
+compareNowBtn.disabled = selectedProducts.length < 2;
+compareNowBtn.classList.toggle('disabled:opacity-50', selectedProducts.length < 2);
+} else {
+comparisonPanel.classList.remove('active');
+}
+}
+
+window.removeFromComparison = function(productId) {
+selectedProducts = selectedProducts.filter(p => p.id !== productId);
+const button = document.querySelector(`[data-product-id="${productId}"]`);
+if (button) {
+button.querySelector('i').classList.remove('ri-check-line');
+button.querySelector('i').classList.add('ri-add-line');
+button.classList.remove('bg-primary', 'text-white');
+}
+updateComparisonPanel();
+};
+
+closeComparison.addEventListener('click', function() {
+selectedProducts = [];
+compareButtons.forEach(button => {
+button.querySelector('i').classList.remove('ri-check-line');
+button.querySelector('i').classList.add('ri-add-line');
+button.classList.remove('bg-primary', 'text-white');
+});
+comparisonPanel.classList.remove('active');
+});
+
+compareNowBtn.addEventListener('click', function() {
+if (selectedProducts.length >= 2) {
+console.log('Comparing products:', selectedProducts);
+}
+});
+});
+</script>
+
+<script id="modal-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const quickViewButtons = document.querySelectorAll('.quick-view-btn');
+const quickViewModal = document.getElementById('quick-view-modal');
+const closeQuickView = document.getElementById('close-quick-view');
+const advancedSearchBtn = document.getElementById('advanced-search-btn');
+const advancedSearchModal = document.getElementById('advanced-search-modal');
+const closeAdvancedSearch = document.getElementById('close-advanced-search');
+
+quickViewButtons.forEach(button => {
+button.addEventListener('click', function() {
+const productCard = this.closest('.bg-white');
+const productName = productCard.querySelector('h3').textContent;
+const productImage = productCard.querySelector('img').src;
+const productPrice = productCard.querySelector('.text-2xl').textContent;
+
+document.getElementById('modal-product-name').textContent = productName;
+document.getElementById('modal-product-image').src = productImage;
+document.getElementById('modal-product-price').textContent = productPrice;
+
+quickViewModal.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+});
+});
+
+closeQuickView.addEventListener('click', function() {
+quickViewModal.classList.add('hidden');
+document.body.style.overflow = 'auto';
+});
+
+advancedSearchBtn.addEventListener('click', function() {
+advancedSearchModal.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+});
+
+closeAdvancedSearch.addEventListener('click', function() {
+advancedSearchModal.classList.add('hidden');
+document.body.style.overflow = 'auto';
+});
+
+quickViewModal.addEventListener('click', function(e) {
+if (e.target === this) {
+this.classList.add('hidden');
+document.body.style.overflow = 'auto';
+}
+});
+
+advancedSearchModal.addEventListener('click', function(e) {
+if (e.target === this) {
+this.classList.add('hidden');
+document.body.style.overflow = 'auto';
+}
+});
+});
+</script>
+
+<script id="newsletter-signup">
+document.addEventListener('DOMContentLoaded', function() {
+const newsletterForm = document.querySelector('footer .flex:has(input[type="email"])');
+const emailInput = newsletterForm.querySelector('input[type="email"]');
+const submitButton = newsletterForm.querySelector('button');
+
+submitButton.addEventListener('click', function(e) {
+e.preventDefault();
+const email = emailInput.value.trim();
+if (email && email.includes('@')) {
+this.innerHTML = '<div class="w-5 h-5 flex items-center justify-center"><i class="ri-check-line"></i></div>';
+this.classList.add('bg-green-600');
+this.classList.remove('bg-primary');
+emailInput.value = '';
+setTimeout(() => {
+this.innerHTML = '<div class="w-5 h-5 flex items-center justify-center"><i class="ri-send-plane-line"></i></div>';
+this.classList.remove('bg-green-600');
+this.classList.add('bg-primary');
+}, 3000);
+}
+});
+});
+</script>
+
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'dzSETP_zuH6BJ1W2GwoUjw';
+    window.host = 'readdy.ai';
+</script>
